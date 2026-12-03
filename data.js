@@ -30,7 +30,7 @@ window.PORTFOLIO_DATA = {
         flipHint: "↺ chạm thẻ để lật mặt sau",
         stats: [
           { num: "3+", label: "Tháng thực tập tại Hodfords" },
-          { num: "3", label: "Dự án Full-Stack thực tế" },
+          { num: "7", label: "Dự án thực tế & học thuật" },
           { num: "3", label: "Chứng chỉ Google" }
         ],
         scrollLeft: "CUỘN",
@@ -68,8 +68,8 @@ window.PORTFOLIO_DATA = {
       work: {
         eyebrow: "FILE 003 / DỰ ÁN & KINH NGHIỆM",
         title: "THE PROJECT <em>archive.</em>",
-        badge: "03 HỒ SƠ THỰC TẾ · 2025 — 2026",
-        hint: "rút một tập ra xem ↘",
+        badge: "07 HỒ SƠ THỰC TẾ · 2025 — 2026",
+        hint: "chọn một tấm ảnh để xem ↓",
         openCase: "Mở chi tiết dự án →",
         labels: { client: "ĐƠN VỊ", role: "CÔNG NGHỆ", year: "THỜI GIAN", challenge: "BÀI TOÁN", outcome: "KẾT QUẢ & ĐÓNG GÓP", link: "LIÊN KẾT DỰ ÁN" }
       },
@@ -145,7 +145,7 @@ window.PORTFOLIO_DATA = {
         flipHint: "↺ tap card to flip",
         stats: [
           { num: "3+", label: "Months intern at Hodfords" },
-          { num: "3", label: "Full-Stack projects" },
+          { num: "7", label: "Real & Academic projects" },
           { num: "3", label: "Google Certificates" }
         ],
         scrollLeft: "SCROLL",
@@ -183,8 +183,8 @@ window.PORTFOLIO_DATA = {
       work: {
         eyebrow: "FILE 003 / SELECTED PROJECTS",
         title: "THE PROJECT <em>archive.</em>",
-        badge: "03 REAL FILES · 2025 — 2026",
-        hint: "pull a folder out ↘",
+        badge: "07 REAL FILES · 2025 — 2026",
+        hint: "pick a pinned card ↓",
         openCase: "Open case study →",
         labels: { client: "ORG", role: "STACK", year: "PERIOD", challenge: "SCOPE", outcome: "KEY DELIVERABLES", link: "PROJECT LINK" }
       },
@@ -381,6 +381,126 @@ window.PORTFOLIO_DATA = {
         fig: "FIG. 03 — DANAEVENT SPARK",
         challenge: "Manual registration tracking broke down when events reached capacity.",
         outcome: "Designed AutoLockEvent and auto-promoting Waitlist; refactored with OOP & clean-code principles via GitHub and Jira."
+      }
+    },
+    {
+      id: "dancing-dad",
+      num: "04",
+      code: "HODFORDS · 2026",
+      name: "DANCING DAD",
+      year: "2026",
+      image: "assets/Product/dancing-dad.jpg",
+      url: "",
+      gradient: "linear-gradient(135deg, #1b2238 0%, #3a4f7a 100%)",
+      vi: {
+        category: "Python · Unity/UMA · DECA · Blender",
+        title: "Pipeline tạo avatar 3D chuyển động từ ảnh chân dung",
+        summary: "Nghiên cứu và xây dựng nhánh pipeline AI/3D tạo nhân vật nhảy múa cá nhân hóa từ ảnh khuôn mặt, kết hợp MakeHuman, MediaPipe, Unity/UMA và FastAPI.",
+        client: "Hodfords · AI/3D Pipeline",
+        deliverables: "Python, FastAPI, Unity/UMA, DECA",
+        fig: "FIG. 04 — DANCING DAD",
+        challenge: "Thay thế công cụ bên thứ 3 chi phí cao; xử lý lỗi export OBJ (IndexError, topology) và hạn chế gắn lưới khuôn mặt phẳng lên mô hình 3D.",
+        outcome: "Hoàn thành base body MakeHuman, nhánh Unity/UMA (đổi trang phục, animation nhảy, hair physics, gắn mặt) qua FastAPI server và debug pipeline DECA."
+      },
+      en: {
+        category: "Python · Unity/UMA · DECA · Blender",
+        title: "AI/3D pipeline generating personalized dancing avatars from photos",
+        summary: "Researched and built a parallel AI/3D pipeline branch to generate personalized 3D dancing avatars using MakeHuman, MediaPipe, Unity/UMA, and FastAPI.",
+        client: "Hodfords · AI/3D Pipeline",
+        deliverables: "Python, FastAPI, Unity/UMA, DECA",
+        fig: "FIG. 04 — DANCING DAD",
+        challenge: "Replacing costly third-party tools while debugging DECA OBJ export errors (IndexError, degenerate topology) and flat face-mesh attachment limits.",
+        outcome: "Delivered MakeHuman base body, end-to-end Unity/UMA branch (outfit-swap, dance animation, hair physics, face-attachment) on FastAPI, and DECA debugging."
+      }
+    },
+    {
+      id: "library-management",
+      num: "05",
+      code: "GITHUB · 2026",
+      name: "LIBRARY MANAGEMENT",
+      year: "2025 – 2026",
+      image: "assets/Product/library-management.jpg",
+      url: "https://github.com/NguyenThiNgocAnh03/library_management_project",
+      gradient: "linear-gradient(135deg, #0f2d38 0%, #1d5d73 100%)",
+      vi: {
+        category: "PHP · MySQL · HTML · CSS · JS",
+        title: "Hệ thống quản lý thư viện phân quyền & lọc sách trực quan",
+        summary: "Xây dựng hệ thống quản lý thư viện Full-Stack với xác thực người dùng, phân quyền (RBAC), trang quản trị và bộ lọc tìm kiếm sách.",
+        client: "Dự án nhóm · PNV",
+        deliverables: "PHP, MySQL, HTML, CSS, JS",
+        fig: "FIG. 05 — LIBRARY MANAGEMENT",
+        challenge: "Kiểm soát quyền truy cập theo vai trò (admin/người đọc) và giúp tra cứu đầu sách nhanh chóng khi dữ liệu tăng lên.",
+        outcome: "Hoàn thiện xác thực, phân quyền RBAC, admin dashboard và tính năng lọc sách; phối hợp nhóm hiệu quả qua GitHub và Jira."
+      },
+      en: {
+        category: "PHP · MySQL · HTML · CSS · JS",
+        title: "Full-Stack library management with RBAC & book filtering",
+        summary: "Built a full-stack library system featuring user authentication, role-based access control, an admin dashboard, and book filtering.",
+        client: "Team Project · PNV",
+        deliverables: "PHP, MySQL, HTML, CSS, JS",
+        fig: "FIG. 05 — LIBRARY MANAGEMENT",
+        challenge: "Enforcing clean role-based permissions between admins and readers while keeping book catalog discovery fast.",
+        outcome: "Implemented auth & RBAC, admin dashboard, and book filtering; collaborated across the team using GitHub and Jira."
+      }
+    },
+    {
+      id: "online-courses",
+      num: "06",
+      code: "GITHUB · 2025",
+      name: "ONLINE COURSES",
+      year: "2025",
+      image: "assets/Product/online-courses.jpg",
+      url: "https://github.com/NguyenThiNgocAnh03/onlinecourses",
+      gradient: "linear-gradient(135deg, #3c2247 0%, #6d3b82 100%)",
+      vi: {
+        category: "PHP · MySQL · HTML · CSS",
+        title: "Nền tảng bán khóa học trực tuyến với quản lý đơn & email xác nhận",
+        summary: "Phát triển website khóa học trực tuyến tích hợp phân quyền admin, thao tác CRUD, tìm kiếm lọc theo giá/từ khóa và quản lý đơn hàng.",
+        client: "Dự án Full-Stack · PNV",
+        deliverables: "PHP, MySQL, HTML, CSS",
+        fig: "FIG. 06 — ONLINE COURSES",
+        challenge: "Xây dựng luồng tìm kiếm khóa học linh hoạt và xử lý đơn đăng ký kèm xác nhận tự động qua email.",
+        outcome: "Hoàn thành CRUD cho admin, bộ lọc theo giá & từ khóa, quản lý đơn hàng, lịch sử mua và gửi email xác nhận."
+      },
+      en: {
+        category: "PHP · MySQL · HTML · CSS",
+        title: "Online course platform with filtering, orders & email confirmation",
+        summary: "Built a full-stack course website with admin roles, CRUD operations, price/keyword search & filtering, and order management.",
+        client: "Full-Stack Project · PNV",
+        deliverables: "PHP, MySQL, HTML, CSS",
+        fig: "FIG. 06 — ONLINE COURSES",
+        challenge: "Combining flexible price/keyword course discovery with reliable order tracking and automated email confirmations.",
+        outcome: "Delivered admin CRUD, price & keyword filtering, order management, email confirmation, and order history."
+      }
+    },
+    {
+      id: "dav-travel",
+      num: "07",
+      code: "GITHUB · 2025",
+      name: "DAV-TRAVEL",
+      year: "2025",
+      image: "assets/Product/dav-travel.jpg",
+      url: "https://github.com/NguyenThiNgocAnh03/Dav-Travel",
+      gradient: "linear-gradient(135deg, #1b4353 0%, #2b7a78 100%)",
+      vi: {
+        category: "HTML · CSS · JavaScript · Database",
+        title: "Website đặt tour du lịch trực tuyến & điều phối nhóm",
+        summary: "Thiết kế cơ sở dữ liệu cho website tour, xây dựng trang chủ, tìm kiếm, đặt tour, trang lịch sử và điều phối phân công thành viên.",
+        client: "Dự án nhóm · PNV",
+        deliverables: "HTML, CSS, JS, Database",
+        fig: "FIG. 07 — DAV-TRAVEL",
+        challenge: "Đồng bộ luồng tìm kiếm – đặt tour – xem lịch sử cho người dùng đồng thời điều phối tiến độ giữa các thành viên nhóm.",
+        outcome: "Xây dựng database tour, hoàn thiện homepage, tìm kiếm, đặt tour, trang lịch sử và phân công nhiệm vụ điều phối nhóm."
+      },
+      en: {
+        category: "HTML · CSS · JavaScript · Database",
+        title: "Tour booking website with search, booking flow & team coordination",
+        summary: "Built the tour database and implemented homepage, search, booking, and history pages while coordinating team tasks.",
+        client: "Team Project · PNV",
+        deliverables: "HTML, CSS, JS, Database",
+        fig: "FIG. 07 — DAV-TRAVEL",
+        challenge: "Delivering a cohesive search-to-booking-to-history user flow while coordinating task ownership across teammates.",
+        outcome: "Designed the tour database, shipped search, booking, homepage, and history pages, and coordinated team deliverables."
       }
     }
   ],

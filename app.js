@@ -339,7 +339,7 @@
         <div class="archive-note-card">
           <span class="archive-stamp" aria-hidden="true">SHIPPED ✓</span>
           <div class="archive-note-card__top">
-            <span>Nº ${proj.num} / 0${DATA.projects.length}</span>
+            <span>Nº ${proj.num} / ${String(DATA.projects.length).padStart(2, "0")}</span>
             <span>${p.category.toUpperCase()}</span>
           </div>
           <h3>${proj.name}</h3>
@@ -358,29 +358,23 @@
     if (btn) btn.addEventListener("click", () => openProjectModal(proj));
   };
 
-  const folderThemes = ["red", "cream", "kraft"];
-  const tabOffsets = ["16px", "185px", "345px"];
+  const pinRotations = [-2.2, 1.8, -1.2, 2.4, -1.8, 1.4, -2];
 
   const renderFolderStack = () => {
     if (!folderStack) return;
     folderStack.innerHTML = DATA.projects
       .map(
         (proj, idx) => `
-        <button type="button" class="project-folder project-folder--${folderThemes[idx % 3]} ${idx === activeProjectIndex ? "is-active" : ""}" style="--tab-x:${tabOffsets[idx % 3]}" role="tab" aria-selected="${idx === activeProjectIndex}" data-idx="${idx}">
-          <span class="project-folder__tab">
-            <strong>${proj.num} ${proj.name}</strong>
-            <span>${proj.year}</span>
-          </span>
-          <div class="project-folder__row">
-            <span>${proj[currentLang].category.toUpperCase()}</span>
-            <span>${proj.code}</span>
-          </div>
+        <button type="button" class="pin-card ${idx === activeProjectIndex ? "is-active" : ""}" style="--rot:${pinRotations[idx % pinRotations.length]}deg" role="tab" aria-selected="${idx === activeProjectIndex}" data-idx="${idx}">
+          <img src="${proj.image}" alt="${proj.name}" loading="lazy" />
+          <div class="pin-card__title">${proj.name}</div>
+          <div class="pin-card__meta">${proj.num} · ${proj.code}</div>
         </button>
       `
       )
       .join("");
 
-    const buttons = folderStack.querySelectorAll(".project-folder");
+    const buttons = folderStack.querySelectorAll(".pin-card");
     buttons.forEach((btn) => {
       btn.addEventListener("click", () => {
         activeProjectIndex = Number(btn.dataset.idx);
