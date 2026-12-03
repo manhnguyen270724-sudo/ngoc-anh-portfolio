@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Thị Ngọc Anh — Full-Stack Developer Intern · Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="apple-touch-icon" href="assets/logo.svg" />
+  <meta name="theme-color" content="#b3262d" />
+  <meta name="description"
+    content="Portfolio của Nguyễn Thị Ngọc Anh — Full-Stack Developer Intern tại Passerelles Numériques Vietnam (DNC)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Dancing+Script:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;600&family=Patrick+Hand&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Thanh điều hướng -->
+  <header class="nav" id="top-nav">
+    <a href="#cf-top" class="nav__brand">
+      <img src="assets/logo.svg" alt="NA Logo" class="nav__logo-mark" width="36" height="36" />
+      <span class="nav__name">Ngọc Anh</span>
+      <span class="nav__star" aria-hidden="true">✳</span>
+      <span class="nav__sub">Portfolio</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Điều hướng chính">
+      <a href="#cf-about"><span>01</span> <em data-i18n="nav.dossier">Hồ sơ</em></a>
+      <a href="#cf-work"><span>02</span> <em data-i18n="nav.work">Dự án</em></a>
+      <a href="#cf-journey"><span>03</span> <em data-i18n="nav.journey">Hành trình</em></a>
+      <a href="#cf-contact"><span>04</span> <em data-i18n="nav.contact">Liên hệ</em></a>
+    </nav>
+
+    <div class="nav__right">
+      <div class="nav__socials" aria-label="Liên kết nhanh">
+        <a href="https://github.com/NguyenThiNgocAnh03" target="_blank" rel="noopener" class="nav__icon"
+          aria-label="GitHub" title="GitHub (NguyenThiNgocAnh03)">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/nguyen-thi-ngoc-anh-220840388/" target="_blank" rel="noopener"
+          class="nav__icon" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path
+              d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A2 2 0 1 0 5.25 7.5A2 2 0 1 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn is-active" data-lang="vi">VI</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+
+      <button type="button" class="nav__cv" id="open-cv-modal">
+        <span data-i18n="nav.downloadCv">Xem &amp; Tải CV</span> ↗
+      </button>
+
+      <div class="nav__status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-i18n="nav.status">ĐÀ NẴNG · Sẵn sàng</span>
+      </div>
+    </div>
+
+    <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer__tools">
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn is-active" data-lang="vi">VI</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="Nguyen Thi Ngc ANh_CV.pdf" download="Nguyen_Thi_Ngoc_Anh_CV.pdf" class="btn btn--red btn--sm"
+        data-i18n="nav.downloadCv">Tải CV ↓</a>
+    </div>
+    <a href="#cf-about"><span>01</span> <em data-i18n="nav.dossier">Hồ sơ</em></a>
+    <a href="#cf-work"><span>02</span> <em data-i18n="nav.work">Dự án</em></a>
+    <a href="#cf-journey"><span>03</span> <em data-i18n="nav.journey">Hành trình</em></a>
+    <a href="#cf-contact"><span>04</span> <em data-i18n="nav.contact">Liên hệ</em></a>
+  </div>
+
+  <main>
+    <!-- SCREEN 1: HERO & THẺ ID ĐEO CỔ VẬT LÝ -->
+    <section class="hero" id="cf-top" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <div class="hero__left">
+          <p class="file-eyebrow" data-i18n="hero.eyebrow">◀ FILE 001 / DANH TÍNH — FULL-STACK DEVELOPER INTERN</p>
+
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__hello anim-up" style="--d:0.08s">HELLO,<br />I’M</span>
+            <span class="hero__name-wrap anim-up" style="--d:0.22s">
+              <em class="hero__script">Ngọc Anh</em>
+              <span class="hero__underline" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <div class="hero__subblock">
+            <h2 class="hero__role" data-i18n-html="hero.role">FULL-STACK DEVELOPER INTERN<br /><em>&amp;</em> SOFTWARE
+              ENGINEER.</h2>
+            <p class="hero__bio" data-i18n="hero.bio">
+              Sinh viên năm 3 ngành Kỹ thuật Phần mềm tại Passerelles Numériques Vietnam (DNC) với kinh nghiệm thực
+              chiến qua các dự án web và kỳ thực tập 3 tháng tại Hodfords.
+            </p>
+            <div class="hero__actions">
+              <a href="#cf-work" class="btn btn--red" data-i18n="hero.ctaWork">Mở hồ sơ dự án →</a>
+              <a href="Nguyen Thi Ngc ANh_CV.pdf" download="Nguyen_Thi_Ngoc_Anh_CV.pdf" class="btn btn--navy"
+                data-i18n="hero.ctaCv">Tải CV (PDF) ↓</a>
+              <a href="#cf-about" class="btn btn--outline" data-i18n="hero.ctaAbout">Về mình</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="postage-stamp postage-stamp--hero" aria-hidden="true">
+            <span>REACT</span>
+            <span>LARAVEL</span>
+            <span>NODE.JS</span>
+            <span>MYSQL</span>
+          </div>
+
+          <svg class="marker-loop" viewBox="0 0 380 460" aria-hidden="true">
+            <path d="M250 44 C332 32, 366 132, 322 222 C282 302, 186 292, 132 348 C90 392, 138 446, 232 420" />
+          </svg>
+
+          <!-- Vùng treo thẻ vật lý: Dây nối động theo thẻ -->
+          <div class="hero__lanyard-stage" id="lanyard-stage">
+            <div class="hand-note hand-note--pull" aria-hidden="true">
+              <span data-i18n="hero.pullHint">kéo thẻ thử xem!</span>
+              <svg viewBox="0 0 60 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M6 16c18-10 34-6 46 8" />
+                <path d="M44 25l8-1-2-8" />
+              </svg>
+            </div>
+
+            <!-- Dây đeo SVG vẽ động từ điểm neo (190, -10) tới kẹp thẻ, in chữ dọc dây đeo -->
+            <svg class="lanyard-strap" id="lanyard-strap" viewBox="0 0 380 120" aria-hidden="true">
+              <path id="lanyard-band-shadow" d="M190 -10 Q190 45 190 92" stroke="rgba(20,39,71,0.18)" stroke-width="38"
+                fill="none" stroke-linecap="round" />
+              <path id="lanyard-band" d="M190 -10 Q190 45 190 92" stroke="#b3262d" stroke-width="34" fill="none"
+                stroke-linecap="round" />
+              <path id="lanyard-band-stripe" d="M190 -10 Q190 45 190 92" stroke="rgba(247,245,239,0.18)"
+                stroke-width="30" stroke-dasharray="1 7" fill="none" />
+              <text fill="#f7f5ef" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600"
+                letter-spacing="1.6" text-anchor="middle">
+                <textPath href="#lanyard-band" startOffset="52%" dominant-baseline="central">THE CREATIVE FILES · VOL.01
+                </textPath>
+              </text>
+            </svg>
+
+            <div class="id-card-rig" id="id-card-rig" tabindex="0" role="button"
+              aria-label="Thẻ ID tương tác. Kéo để lắc dây đeo hoặc chạm để lật mặt sau.">
+              <div class="id-clip" aria-hidden="true">
+                <div class="id-clip__body"></div>
+                <div class="id-clip__bar"></div>
+              </div>
+
+              <div class="id-card" id="id-card">
+                <div class="id-card__glare" id="id-glare" aria-hidden="true"></div>
+
+                <!-- Mặt trước: To, thoáng, ảnh & chữ rõ ràng -->
+                <div class="id-card__face id-card__face--front">
+                  <div class="id-sleeve">
+                    <div class="id-card__head">
+                      <div>
+                        <strong class="id-card__h1" data-i18n-html="hero.cardTitle">DEVELOPER<br />ID CARD</strong>
+                        <p class="id-card__studio" data-i18n="hero.cardSub">PNV · ĐÀ NẴNG · VIỆT NAM</p>
+                      </div>
+                      <span class="id-card__num">Nº 2026</span>
+                    </div>
+
+                    <div class="id-card__grid">
+                      <div class="id-card__fields">
+                        <div class="id-field">
+                          <span data-i18n="hero.cardFields.name">HỌ TÊN</span>
+                          <strong data-i18n="hero.cardValues.name">Nguyễn Thị Ngọc Anh</strong>
+                        </div>
+                        <div class="id-field">
+                          <span data-i18n="hero.cardFields.role">VỊ TRÍ</span>
+                          <strong data-i18n="hero.cardValues.role">Full-Stack Dev Intern</strong>
+                        </div>
+                        <div class="id-field">
+                          <span data-i18n="hero.cardFields.based">ĐỊA ĐIỂM</span>
+                          <strong data-i18n="hero.cardValues.based">Sơn Trà, Đà Nẵng</strong>
+                        </div>
+                        <div class="id-field">
+                          <span data-i18n="hero.cardFields.edu">ĐÀO TẠO</span>
+                          <strong data-i18n="hero.cardValues.edu">PNV · DNC (2024–2027)</strong>
+                        </div>
+                      </div>
+
+                      <div class="id-portrait-box">
+                        <img src="assets/My photo/avatar.jpg" alt="Nguyễn Thị Ngọc Anh" />
+                      </div>
+                    </div>
+
+                    <div class="id-card__bottom">
+                      <div class="id-card__cert">
+                        <small data-i18n="hero.cardCert">SINH VIÊN KỸ THUẬT PHẦN MỀM TẠI PASSERELLES NUMÉRIQUES
+                          VIETNAM.</small>
+                        <div class="id-card__sig">Ngọc Anh</div>
+                        <span class="id-card__sigline">SIGNATURE</span>
+                      </div>
+                      <div class="id-card__seal-wrap">
+                        <div class="id-seal-circle">na</div>
+                        <span class="mono-xs">ID-2026</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mặt sau -->
+                <div class="id-card__face id-card__face--back">
+                  <div class="id-card__head" style="border-bottom-color: rgba(247,245,239,0.2)">
+                    <strong style="color:var(--pink);font-family:var(--f-mono);font-size:0.78rem"
+                      data-i18n="hero.backBadge">HỒ SƠ KỸ THUẬT</strong>
+                    <span class="id-card__num" style="color:var(--paper)">BACKSIDE</span>
+                  </div>
+                  <div class="id-back-block">
+                    <h4 data-i18n="hero.backBioTitle">MỤC TIÊU</h4>
+                    <p data-i18n="hero.backBio">Phát triển tính năng web Full-Stack, thiết kế cơ sở dữ liệu tối ưu và
+                      đóng góp vào các dự án phần mềm thực tế.</p>
+                  </div>
+                  <div class="id-back-block">
+                    <h4 data-i18n="hero.backStackTitle">CÔNG NGHỆ CHÍNH</h4>
+                    <div class="id-chips">
+                      <span>PHP</span><span>Laravel</span><span>React</span><span>Node.js</span><span>Prisma</span><span>MySQL</span><span>WordPress</span>
+                    </div>
+                  </div>
+                  <div class="id-back-block">
+                    <h4 data-i18n="hero.backContactTitle">LIÊN HỆ NHANH</h4>
+                    <p class="mono-sm">anh.nguyen27@student.passerellesnumeriques.org<br />0799169436</p>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;align-items:center">
+                    <span class="mono-sm" style="opacity:0.75" data-i18n="hero.backFlip">CHẠM ĐỂ LẬT LẠI ↺</span>
+                    <span class="id-seal-circle" style="border-color:var(--pink);color:var(--pink)">na</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hand-note hand-note--flip" aria-hidden="true">
+              <span data-i18n="hero.flipHint">↺ chạm thẻ để lật mặt sau</span>
+            </div>
+          </div>
+
+          <div class="hero__stats" id="hero-stats"></div>
+        </div>
+      </div>
+
+      <a href="#cf-about" class="hero__scroll">
+        <span data-i18n="hero.scrollLeft">CUỘN</span>
+        <span class="scroll-drip" aria-hidden="true"></span>
+        <span data-i18n="hero.scrollRight">MỞ HỒ SƠ</span>
+      </a>
+    </section>
+
+    <!-- SCREEN 2: FILE 002 — BÌA HỒ SƠ MỞ 2 TRANG -->
+    <section class="sec dossier" id="cf-about" aria-labelledby="about-title">
+      <header class="sec__head">
+        <p class="file-eyebrow" data-i18n="dossier.eyebrow">FILE 002 / GIỚI THIỆU — PERSONAL DOSSIER</p>
+        <h2 class="sec__title" id="about-title" data-i18n-html="dossier.title">CON NGƯỜI <em>đằng sau</em> TỪNG DÒNG
+          CODE.</h2>
+        <p class="sec__desc" data-i18n="dossier.desc">Mở bìa hồ sơ để xem tiểu sử, kỹ năng lập trình, học vấn &amp; kinh
+          nghiệm thực tập — hoặc bấm các tab bên phải.</p>
+      </header>
+
+      <div class="dossier-spread" id="dossier-folder" data-open="true">
+        <div class="dossier-closed-cover" id="dossier-cover">
+          <div class="dossier-closed-cover__inner">
+            <span class="mono-sm">DOSSIER Nº 002 · SOFTWARE ENGINEERING</span>
+            <h3>NGUYỄN THỊ NGỌC ANH</h3>
+            <p class="hand-sm" data-i18n="dossier.closedHint">nhấn để mở hồ sơ →</p>
+          </div>
+        </div>
+
+        <div class="dossier-open-book" id="dossier-body">
+          <div class="dossier-left-page">
+            <figure class="clipped-polaroid">
+              <span class="paperclip" aria-hidden="true"></span>
+              <img src="assets/My photo/Anh2.jpg" alt="Nguyễn Thị Ngọc Anh" />
+              <figcaption data-i18n="dossier.caption">PNV · Đà Nẵng, 2026</figcaption>
+            </figure>
+
+            <div class="dossier-handnote" aria-hidden="true">
+              <span data-i18n-html="dossier.handnote">← đây là mình<br />sinh viên năm 3 PNV</span>
+              <svg viewBox="0 0 90 30" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round">
+                <path d="M4 22 C24 6, 46 28, 84 10" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="dossier-right-page">
+            <div class="dossier-sheet-wrap">
+              <article class="dossier-sheet is-active" id="sheet-bio" role="tabpanel">
+                <div class="sheet-meta">
+                  <span>SHEET 01 — BIOGRAPHY</span>
+                  <span>PNV · DNC</span>
+                </div>
+                <h3 class="sheet-heading" data-i18n="dossier.bioTitle">Nguyễn Thị Ngọc Anh</h3>
+                <p class="sheet-lead" data-i18n="dossier.bioLead"></p>
+                <p data-i18n="dossier.bioBody"></p>
+                <div class="certs-box">
+                  <h4 data-i18n="dossier.certsTitle">CHỨNG CHỈ &amp; NGÔN NGỮ</h4>
+                  <ul id="certs-list"></ul>
+                </div>
+              </article>
+
+              <article class="dossier-sheet" id="sheet-skills" role="tabpanel" hidden>
+                <div class="sheet-meta">
+                  <span>SHEET 02 — TECHNICAL SKILLS</span>
+                  <span>FULL-STACK</span>
+                </div>
+                <h3 class="sheet-heading" data-i18n="dossier.skillsTitle">Kỹ năng chuyên môn</h3>
+                <div class="skills-grid" id="skills-grid"></div>
+              </article>
+
+              <article class="dossier-sheet" id="sheet-experience" role="tabpanel" hidden>
+                <div class="sheet-meta">
+                  <span>SHEET 03 — EXPERIENCE &amp; EDUCATION</span>
+                  <span>2024 — 2027</span>
+                </div>
+                <h3 class="sheet-heading" data-i18n="dossier.expTitle">Kinh nghiệm &amp; Học vấn</h3>
+                <div class="exp-list" id="exp-list"></div>
+              </article>
+            </div>
+
+            <div class="dossier-edge-tabs" role="tablist" aria-label="Trang hồ sơ">
+              <button type="button" class="edge-tab edge-tab--dark is-active" role="tab" aria-selected="true"
+                data-tab="bio">
+                <span data-i18n="dossier.tabs.bio">TIỂU SỬ</span><i>✳</i>
+              </button>
+              <button type="button" class="edge-tab edge-tab--red" role="tab" aria-selected="false" data-tab="skills">
+                <span data-i18n="dossier.tabs.skills">KỸ NĂNG</span><i>✳</i>
+              </button>
+              <button type="button" class="edge-tab edge-tab--cream" role="tab" aria-selected="false"
+                data-tab="experience">
+                <span data-i18n="dossier.tabs.exp">KINH NGHIỆM</span><i>✳</i>
+              </button>
+            </div>
+
+            <div class="bottom-stickers" aria-hidden="true">
+              <span class="stk stk--white">PHP / LARAVEL</span>
+              <span class="stk stk--red">REACT / JS</span>
+              <span class="stk stk--white">NODE.JS</span>
+              <span class="stk stk--blue">MYSQL / PRISMA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dossier-footer-btn">
+          <button type="button" class="btn btn--outline btn--sm" id="dossier-toggle" aria-expanded="true"
+            data-i18n="dossier.closeBtn">
+            Đóng hồ sơ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: FILE 003 — CHỒNG FOLDER DỰ ÁN + BẢNG KRAFT -->
+    <section class="sec archive" id="cf-work" aria-labelledby="work-title">
+      <header class="sec__head">
+        <p class="file-eyebrow" data-i18n="work.eyebrow">FILE 003 / DỰ ÁN &amp; KINH NGHIỆM</p>
+        <div class="sec__head-row">
+          <h2 class="sec__title" id="work-title" data-i18n-html="work.title">THE PROJECT <em>archive.</em></h2>
+          <div class="archive__meta">
+            <span class="mono-badge" data-i18n="work.badge">03 HỒ SƠ THỰC TẾ · 2025 — 2026</span>
+            <span class="hand-hint" data-i18n="work.hint">rút một tập ra xem ↘</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="archive-grid">
+        <div class="folder-stack" id="folder-stack" role="tablist" aria-label="Tập hồ sơ dự án"></div>
+        <div class="archive-board" id="case-sheet" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- FILE 004: QUY TRÌNH PHÁT TRIỂN -->
+    <section class="sec process" id="cf-process" aria-labelledby="process-title">
+      <header class="sec__head">
+        <p class="file-eyebrow" data-i18n="process.eyebrow">FILE 004 / QUY TRÌNH PHÁT TRIỂN</p>
+        <div class="sec__head-row">
+          <div>
+            <h2 class="sec__title" id="process-title" data-i18n-html="process.title">DOCUMENTED <em>workflow.</em></h2>
+            <p class="sec__desc" data-i18n="process.desc">Cách mình tiếp cận từ lúc đọc yêu cầu đến khi đưa sản phẩm lên
+              production.</p>
+          </div>
+          <button type="button" class="btn btn--outline btn--sm" id="reset-desk-btn" data-i18n="process.reset">Xếp lại
+            bàn ↺</button>
+        </div>
+      </header>
+
+      <div class="desk-surface" id="desk-surface"></div>
+    </section>
+
+    <!-- SCREEN 4: FILE 005 — LỊCH HÀNH TRÌNH -->
+    <section class="sec journey" id="cf-journey" aria-labelledby="journey-title">
+      <header class="sec__head">
+        <p class="file-eyebrow" data-i18n="journey.eyebrow">FILE 005 / HÀNH TRÌNH HỌC TẬP &amp; LÀM VIỆC</p>
+        <h2 class="sec__title" id="journey-title" data-i18n-html="journey.title">EVERY MILESTONE HAS A <em>story.</em>
+        </h2>
+        <p class="sec__desc" data-i18n="journey.desc">Cuốn lịch ghi lại các cột mốc từ khi bước vào Passerelles
+          Numériques Vietnam đến kỳ thực tập tại Hodfords.</p>
+      </header>
+
+      <div class="journey-grid">
+        <div class="calendar-board">
+          <div class="calendar-card__head">
+            <div class="cal-title-wrap">
+              <strong id="cal-month-label">Tháng 10</strong>
+              <span id="cal-year-label">2024</span>
+            </div>
+            <div class="cal-pager">
+              <button type="button" id="cal-prev" aria-label="Mốc trước">‹</button>
+              <span id="cal-counter">01/04</span>
+              <button type="button" id="cal-next" aria-label="Mốc tiếp theo">›</button>
+            </div>
+          </div>
+
+          <div class="cal-weekdays" aria-hidden="true">
+            <span>CN</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span>
+          </div>
+          <div class="cal-table-wrap">
+            <div class="cal-days" id="cal-days"></div>
+            <div class="polaroid-board" id="polaroid-board"></div>
+          </div>
+        </div>
+
+        <aside class="journey-side">
+          <div class="highlight-card" id="highlight-card">
+            <span class="highlight-card__tag" data-i18n="journey.highlights">ĐIỂM NHẤN</span>
+            <div class="hl-row">
+              <span class="hl-date" id="hl-date">14.10</span>
+              <div>
+                <h3 id="hl-title"></h3>
+                <p class="hand-blue" id="hl-note"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cal-months" id="cal-months" role="tablist" aria-label="Các mốc thời gian"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: FILE 006 — NĂNG LỰC CHUYÊN MÔN -->
+    <section class="sec services" id="cf-services" aria-labelledby="services-title">
+      <header class="sec__head sec__head--split">
+        <div>
+          <p class="file-eyebrow" data-i18n="services.eyebrow">FILE 006 / NĂNG LỰC CHUYÊN MÔN</p>
+          <h2 class="sec__title" id="services-title" data-i18n-html="services.title">
+            TECHNICAL<br /><em>departments.</em></h2>
+        </div>
+        <p class="sec__desc" data-i18n="services.desc">Mỗi tab là một mảng kỹ năng trong CV. Chọn từng tab để xem công
+          nghệ, công cụ và dự án mình đã áp dụng.</p>
+      </header>
+
+      <div class="dept-folder-wrap">
+        <div class="dept-top-tabs" id="dept-tabs" role="tablist" aria-label="Các mảng kỹ năng"></div>
+        <div class="dept-folder-body" id="dept-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- FILE 007: VÒNG XOAY CHỨNG CHỈ -->
+    <section class="sec certs" id="cf-certs" aria-labelledby="certs-title">
+      <header class="sec__head sec__head--split">
+        <div>
+          <p class="file-eyebrow" data-i18n="certs.eyebrow">FILE 007 / CHỨNG CHỈ XÁC THỰC</p>
+          <h2 class="sec__title" id="certs-title" data-i18n-html="certs.title">VERIFIED <em>certificates.</em></h2>
+        </div>
+        <p class="sec__desc" data-i18n="certs.desc">Bộ chứng chỉ chính thức từ Google &amp; Coursera có liên kết xác
+          thực trực tiếp. Tự động xoay vòng hoặc bấm để xem chi tiết.</p>
+      </header>
+
+      <div class="cert-stage" id="cert-stage">
+        <div class="cert-ring" id="cert-ring"></div>
+
+        <div class="cert-controls">
+          <button type="button" class="cert-nav" id="cert-prev" aria-label="Previous certificate">‹</button>
+          <div class="cert-dots" id="cert-dots"></div>
+          <button type="button" class="cert-nav" id="cert-next" aria-label="Next certificate">›</button>
+          <button type="button" class="btn btn--outline btn--sm" id="cert-autoplay-btn" data-i18n="certs.pause">Tạm dừng
+            xoay</button>
+        </div>
+
+        <div class="cert-active-bar" id="cert-active-bar" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- FILE 007: GHI CHÚ CÁ NHÂN -->
+    <section class="sec notes" id="cf-notes" aria-labelledby="notes-title">
+      <div class="note-card">
+        <div class="note-card__meta" id="notes-meta"></div>
+        <p class="file-eyebrow" data-i18n="notes.eyebrow">FILE 007 / GHI CHÚ CÁ NHÂN</p>
+        <h2 class="note-card__title" id="notes-title" data-i18n-html="notes.title">CLEAN CODE TELLS A <em>story.</em>
+        </h2>
+        <blockquote class="note-card__quote" data-i18n="notes.quote"></blockquote>
+        <div class="note-card__foot">
+          <span class="note-card__sig">Ngọc Anh</span>
+          <span class="wax-stamp" aria-hidden="true">NA·PNV</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: FILE 008 — LIÊN HỆ -->
+    <section class="sec contact" id="cf-contact" aria-labelledby="contact-title">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="file-eyebrow" data-i18n="contact.eyebrow">FILE 008 / LIÊN HỆ</p>
+          <h2 class="contact__big" id="contact-title" data-i18n-html="contact.title">
+            LET’S BUILD<br />SOMETHING<br />GREAT. <em>Get in touch.</em>
+          </h2>
+
+          <div class="contact-stamp-note">
+            <span class="pushpin" aria-hidden="true"></span>
+            <p data-i18n-html="contact.stamp">Đang tìm cơ hội<br />Full-Stack Intern / Fresher!</p>
+          </div>
+
+          <div class="contact-pills">
+            <a href="mailto:anh.nguyen27@student.passerellesnumeriques.org"
+              class="btn btn--red">anh.nguyen27@student.passerellesnumeriques.org →</a>
+            <a href="tel:+84799169436" class="btn btn--outline">Zalo / Tel: 0799 169 436</a>
+            <a href="Nguyen Thi Ngc ANh_CV.pdf" download="Nguyen_Thi_Ngoc_Anh_CV.pdf" class="btn btn--navy"
+              data-i18n="nav.downloadCv">Tải CV ↓</a>
+          </div>
+        </div>
+
+        <div class="mailbox-stage">
+          <div class="hand-note hand-note--mailbox" aria-hidden="true">
+            <span data-i18n="contact.mailboxHint">nhấn vào hộp thư nhé!</span>
+            <svg viewBox="0 0 60 28" fill="none" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round">
+              <path d="M6 10c18-6 34 0 46 12" />
+              <path d="M44 23l8-1-2-8" />
+            </svg>
+          </div>
+
+          <div class="mailbox-scene">
+            <button type="button" class="mailbox" id="mailbox-btn" aria-expanded="false" aria-label="Mở hộp thư liên hệ"
+              style="width:280px">
+              <svg viewBox="0 0 320 260" fill="none"
+                style="width:100%;height:auto;filter:drop-shadow(0 18px 28px rgba(20,39,71,0.22))">
+                <path d="M132 146 C96 112, 54 142, 82 178 C98 198, 128 205, 148 182" stroke="#b3262d" stroke-width="11"
+                  stroke-linecap="round" fill="none" />
+                <path d="M132 146 C158 118, 192 148, 168 182" stroke="#8c1b21" stroke-width="10" stroke-linecap="round"
+                  fill="none" />
+                <g transform="translate(36 168) rotate(-12)">
+                  <rect width="84" height="54" rx="2" fill="#dcd3c2" stroke="#142747" stroke-opacity="0.25" />
+                  <path d="M2 2 L42 30 L82 2" stroke="#142747" stroke-opacity="0.25" />
+                </g>
+                <g transform="translate(52 178) rotate(-4)">
+                  <rect width="86" height="56" rx="2" fill="#e6decb" stroke="#142747" stroke-opacity="0.28" />
+                  <path d="M2 2 L43 32 L84 2" stroke="#142747" stroke-opacity="0.28" />
+                  <circle cx="43" cy="30" r="8" fill="#b3262d" />
+                </g>
+                <rect x="196" y="140" width="26" height="108" rx="3" fill="url(#postGrad)" />
+                <path d="M130 58 C130 28, 178 24, 248 24 C282 24, 300 44, 300 76 L300 142 L130 142 Z"
+                  fill="url(#mbGrad)" />
+                <path d="M126 60 C126 30, 174 30, 174 60 L174 142 L126 142 Z" fill="#8c1b21" stroke="#5b0f13"
+                  stroke-width="1.5" />
+                <rect x="142" y="18" width="16" height="32" rx="4" fill="#cbd5e1" stroke="#64748b" />
+                <g class="mailbox__flag-svg"
+                  style="transform-origin:226px 96px;transition:transform 0.35s cubic-bezier(0.22,0.8,0.24,1)">
+                  <rect x="220" y="90" width="66" height="14" rx="4" fill="#e12d39" stroke="#8c1b21" />
+                  <circle cx="226" cy="97" r="4" fill="#e2e8f0" />
+                </g>
+                <defs>
+                  <linearGradient id="mbGrad" x1="130" y1="24" x2="300" y2="142" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#c6353d" />
+                    <stop offset="55%" stop-color="#a22128" />
+                    <stop offset="100%" stop-color="#761419" />
+                  </linearGradient>
+                  <linearGradient id="postGrad" x1="196" y1="0" x2="222" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#94a3b8" />
+                    <stop offset="50%" stop-color="#e2e8f0" />
+                    <stop offset="100%" stop-color="#64748b" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </button>
+          </div>
+
+          <div class="letter-card" id="letter-card" hidden>
+            <button type="button" class="letter-card__close" id="letter-close" aria-label="Đóng lá thư">×</button>
+            <p class="letter-card__dear" data-i18n="contact.dear">GỬI NHÀ TUYỂN DỤNG / BẠN,</p>
+            <p class="letter-card__intro" data-i18n="contact.intro">Cảm ơn bạn đã xem hồ sơ của Ngọc Anh! Bạn có thể tải
+              CV hoặc để lại lời nhắn bên dưới.</p>
+
+            <form class="letter-form" id="letter-form">
+              <label>
+                <span data-i18n="contact.nameLabel">TÊN CỦA BẠN</span>
+                <input type="text" name="name" data-i18n-ph="contact.namePh" placeholder="Anh / Chị / Công ty..."
+                  required />
+              </label>
+              <label>
+                <span data-i18n="contact.emailLabel">EMAIL</span>
+                <input type="email" name="email" placeholder="hr@company.com" required />
+              </label>
+              <label>
+                <span data-i18n="contact.msgLabel">LỜI NHẮN</span>
+                <textarea name="message" rows="3" data-i18n-ph="contact.msgPh"
+                  placeholder="Nội dung trao đổi hoặc lịch phỏng vấn..." required></textarea>
+              </label>
+              <div class="letter-form__actions">
+                <button type="submit" class="btn btn--red btn--sm" data-i18n="contact.sendBtn">Gửi lời nhắn →</button>
+                <span class="letter-status" id="letter-status" aria-live="polite"></span>
+              </div>
+            </form>
+
+            <div class="letter-card__sign">
+              <span data-i18n="contact.sign">trân trọng,</span>
+              <strong>Ngọc Anh</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__hero">
+      <div class="foot__wordmark">Ngọc Anh<span>✳</span></div>
+      <p class="foot__tagline" data-i18n-html="footer.tagline">Full-Stack Developer Intern<br />Sơn Trà, Đà Nẵng — Việt
+        Nam</p>
+    </div>
+
+    <div class="foot__cols">
+      <div>
+        <h4 data-i18n="footer.col1">LIÊN HỆ</h4>
+        <a
+          href="mailto:anh.nguyen27@student.passerellesnumeriques.org">anh.nguyen27@student.passerellesnumeriques.org</a>
+        <a href="tel:+84799169436">0799 169 436</a>
+        <span>Sơn Trà, Đà Nẵng</span>
+      </div>
+      <div>
+        <h4 data-i18n="footer.col2">LIÊN KẾT</h4>
+        <a href="https://www.linkedin.com/in/nguyen-thi-ngoc-anh-220840388/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/NguyenThiNgocAnh03" target="_blank" rel="noopener">GitHub (NguyenThiNgocAnh03)</a>
+        <a href="https://www.colsonhouse.co.uk/" target="_blank" rel="noopener">Colson House</a>
+        <a href="Nguyen Thi Ngc ANh_CV.pdf" download="Nguyen_Thi_Ngoc_Anh_CV.pdf" data-i18n="nav.downloadCv">Tải CV
+          (PDF)</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.col3">ĐIỀU HƯỚNG</h4>
+        <a href="#cf-about" data-i18n="nav.dossier">Hồ sơ</a>
+        <a href="#cf-work" data-i18n="nav.work">Dự án</a>
+        <a href="#cf-journey" data-i18n="nav.journey">Hành trình</a>
+        <a href="#cf-contact" data-i18n="nav.contact">Liên hệ</a>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© NGUYỄN THỊ NGỌC ANH</span>
+      <span>THE CREATIVE FILES — VOL.01</span>
+      <span>PNV · DNC</span>
+    </div>
+  </footer>
+
+  <!-- Modal Chi tiết dự án -->
+  <div class="modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__sheet">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Đóng chi tiết dự án">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal Phóng to Polaroid -->
+  <div class="modal" id="polaroid-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pol-modal-caption">
+    <div class="modal__backdrop" id="pol-modal-backdrop"></div>
+    <div class="modal__polaroid">
+      <button type="button" class="modal__close" id="pol-modal-close" aria-label="Đóng ảnh">×</button>
+      <div id="pol-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal Xem trước CV PDF -->
+  <div class="modal" id="cv-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="modal__backdrop" id="cv-modal-backdrop"></div>
+    <div class="modal__sheet modal__sheet--cv">
+      <div class="cv-modal__head">
+        <div>
+          <p class="file-eyebrow" style="margin:0 0 4px">CURRICULUM VITAE · PDF</p>
+          <h3 id="cv-modal-title" style="margin:0;color:var(--navy)">Nguyễn Thị Ngọc Anh — CV</h3>
+        </div>
+        <div class="cv-modal__actions">
+          <a href="Nguyen Thi Ngc ANh_CV.pdf" download="Nguyen_Thi_Ngoc_Anh_CV.pdf" class="btn btn--red btn--sm"
+            data-i18n="hero.ctaCv">Tải CV (PDF) ↓</a>
+          <button type="button" class="modal__close" id="cv-modal-close" aria-label="Đóng xem CV"
+            style="position:static">×</button>
+        </div>
+      </div>
+      <iframe src="Nguyen Thi Ngc ANh_CV.pdf" title="CV Nguyễn Thị Ngọc Anh" class="cv-iframe"></iframe>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
